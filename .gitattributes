@@ -1,0 +1,14 @@
+* text=auto
+*.md text eol=lf
+*.m text eol=lf
+*.typ text eol=lf
+*.sv text eol=lf
+*.svg text eol=lf
+*.slx binary
+*.mat binary
+*.pdf binary
+*.docx binary
+*.pptx binary
+*.jpg binary
+*.jpeg binary
+*.png binary

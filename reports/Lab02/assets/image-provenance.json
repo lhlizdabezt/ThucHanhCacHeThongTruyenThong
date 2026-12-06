@@ -1,0 +1,197 @@
+[
+  {
+    "file": "assets/native/fc_model.png",
+    "kind": "Simulink model diagram",
+    "sha256": "ae73bedc727f91a2a92a678d650a6d2328628fad0c89102ae4dc9a1495780eb2"
+  },
+  {
+    "file": "assets/native/fc_scope1.png",
+    "kind": "Simulink Scope snapshot",
+    "sha256": "51b31777ea6cf8f3c28c9c6aeb23760584cbc0f78ec277308a071223964809de"
+  },
+  {
+    "file": "assets/native/fc_scope2.png",
+    "kind": "Simulink Scope snapshot",
+    "sha256": "b3d01088e2e24f32af8c04cb8626706e792d9a0d0bf745124ef4471840d06978"
+  },
+  {
+    "file": "assets/native/fc_mu05_scope1.png",
+    "kind": "Simulink Scope snapshot",
+    "sha256": "fd5e2a45fc9afa18b0d662486edc494d5c2a6a1050518ce593dcc170d2300b0c"
+  },
+  {
+    "file": "assets/native/sc_model.png",
+    "kind": "Simulink model diagram",
+    "sha256": "2b8bc099e7ece23e5ef75f34d9a6ba15cdc04dcdb181e5d0572cfcc982b15ce8"
+  },
+  {
+    "file": "assets/native/sc_scope1.png",
+    "kind": "Simulink Scope snapshot",
+    "sha256": "60c20158fc930ed1eb6cbe071f7f1a1d2e39e82d05d10cb45ebe53619fe576e5"
+  },
+  {
+    "file": "assets/native/sc_scope2.png",
+    "kind": "Simulink Scope snapshot",
+    "sha256": "bc8940492b947b52c182306d3e23abf8bbe4d1b7b0c54d69ad3fb1445fae8f80"
+  },
+  {
+    "file": "assets/native/ssb_original_model.png",
+    "kind": "Simulink model diagram",
+    "sha256": "ea2dccab88d8f6c148972197587673c9f2d01897ad1acd48be12bfb5c391e5cd"
+  },
+  {
+    "file": "assets/native/ssb_original_scope1.png",
+    "kind": "Simulink Scope snapshot",
+    "sha256": "a8ad3ab814fbaeaf5d58358c118976fa46e366b4e5c537988d19ee94629301ee"
+  },
+  {
+    "file": "assets/native/ssb_lsb_model.png",
+    "kind": "Simulink model diagram",
+    "sha256": "40dc711918bec1f49c1d8bdf50fe2df2c0e3b72023298a1f612d549a5130d0a6"
+  },
+  {
+    "file": "assets/native/ssb_lsb_scope1.png",
+    "kind": "Simulink Scope snapshot",
+    "sha256": "c8dcfb31efaac15793bfc3ca606d19f7ae5f039e7813987c0d0dd14e15e403ad"
+  },
+  {
+    "file": "assets/native/ssb_original_scope2.png",
+    "kind": "Simulink Scope snapshot",
+    "sha256": "889027f3685b3ee44a910f3579e84c819767c7348d6d71adc211f94be9bb3c9f"
+  },
+  {
+    "file": "assets/native/ssb_lsb_scope2.png",
+    "kind": "Simulink Scope snapshot",
+    "sha256": "c457e362804f26b4825ea64cde963516a413305c075f8cbe630b2d96e1f766bd"
+  },
+  {
+    "file": "assets/native/noise_model.png",
+    "kind": "Simulink model diagram",
+    "sha256": "fc60d057b56739adeefe17914ce3b8bf73f758816e151974cbfba04992263c87"
+  },
+  {
+    "file": "assets/native/noise_scope1.png",
+    "kind": "Simulink Scope snapshot",
+    "sha256": "5cb0515648d722b1a99cb6dab5d69dfb612a70257cc5c405a36bc77e4f7bb65a"
+  },
+  {
+    "file": "assets/native/noise_scope2.png",
+    "kind": "Simulink Scope snapshot",
+    "sha256": "567fdfb5d46a8ea77cfa93c28d931ea223ec7e174cd4ff485d57d134eacece28"
+  },
+  {
+    "file": "assets/simulink/fc_spectrum1.jpg",
+    "kind": "Simulink Spectrum Analyzer block screenshot",
+    "sha256": "5bf26ad95dea986df460d19a3a13ff7ede369af1c707a5c8ecb5e39410f6f9bb"
+  },
+  {
+    "file": "assets/simulink/fc_spectrum2.jpg",
+    "kind": "Simulink Spectrum Analyzer block screenshot",
+    "sha256": "894c2c2c4e1f4857e921e49ac91a60f398889c474ce0a9c32c5175f39a4e0b1e"
+  },
+  {
+    "file": "assets/simulink/fc_spectrum3.jpg",
+    "kind": "Simulink Spectrum Analyzer block screenshot",
+    "sha256": "d346b0a2cb7a35e38615b39407af3eee97073ee40efe2bd8ef163c429f72f6b2"
+  },
+  {
+    "file": "assets/simulink/fc_mu05_spectrum1.jpg",
+    "kind": "Simulink Spectrum Analyzer block screenshot",
+    "sha256": "c1eb2221661c048d95994395c60dd33f6e695b0afc0b06ac5474175df5f3a011"
+  },
+  {
+    "file": "assets/simulink/sc_spectrum1.jpg",
+    "kind": "Simulink Spectrum Analyzer block screenshot",
+    "sha256": "ce3f8f69a7d31be296998755f56031c6e6d91f9433a94e6954e070eb657716e5"
+  },
+  {
+    "file": "assets/simulink/sc_spectrum2.jpg",
+    "kind": "Simulink Spectrum Analyzer block screenshot",
+    "sha256": "c3a8bd3352b2d842b15da07fc407e9253da837071c30e96f5fcee3f40147499a"
+  },
+  {
+    "file": "assets/simulink/sc_spectrum3.jpg",
+    "kind": "Simulink Spectrum Analyzer block screenshot",
+    "sha256": "6d2671196e33adb5becd2855accc831cfad471bc135e497c17643791d38bfd10"
+  },
+  {
+    "file": "assets/simulink/ssb_original_spectrum1.jpg",
+    "kind": "Simulink Spectrum Analyzer block screenshot",
+    "sha256": "34fbaaa0df3c379d6e30afec021aedc508c1cad675f1d054c45323f28129b37a"
+  },
+  {
+    "file": "assets/simulink/ssb_original_spectrum2.jpg",
+    "kind": "Simulink Spectrum Analyzer block screenshot",
+    "sha256": "ee1258171ee9e6d69603b1ba7df042280956ad58bec46dd818f2a8e8d4dbfd88"
+  },
+  {
+    "file": "assets/simulink/ssb_lsb_spectrum2.jpg",
+    "kind": "Simulink Spectrum Analyzer block screenshot",
+    "sha256": "e2d8f17b1d322d2106c9f04ae611245b96878373c55807092bd885414d4fb0a8"
+  },
+  {
+    "file": "assets/simulink/ssb_lsb_spectrum3.jpg",
+    "kind": "Simulink Spectrum Analyzer block screenshot",
+    "sha256": "6f749770b14b8be43e8dbe99cd1dff2052164bceaeecb0afdafabc9fe00f97dd"
+  },
+  {
+    "file": "assets/simulink/ssb_lsb_spectrum4.jpg",
+    "kind": "Simulink Spectrum Analyzer block screenshot",
+    "sha256": "64e20cdafcf623ff481ca7f7b5053f1138ea07dc2305ea68cb1ab0f21d0b8a5e"
+  },
+  {
+    "file": "assets/simulink/noise_spectrum1.jpg",
+    "kind": "Simulink Spectrum Analyzer block screenshot",
+    "sha256": "ebb94f85e6f73384e402a5cc3268e519c1c27c8b6c5b115a29a1752b52ab021a"
+  },
+  {
+    "file": "assets/simulink/noise_spectrum2.jpg",
+    "kind": "Simulink Spectrum Analyzer block screenshot",
+    "sha256": "97f36855cd60e0bfe3becf96c7df8257368777ffffd61fa4c7974ca35436a739"
+  },
+  {
+    "file": "assets/simulink/noise_spectrum3.jpg",
+    "kind": "Simulink Spectrum Analyzer block screenshot",
+    "sha256": "6d07831ebce5da049374f4003a7d10dbae495728cc277f250bc79884ae3ce450"
+  },
+  {
+    "file": "assets/simulink/noise_spectrum4.jpg",
+    "kind": "Simulink Spectrum Analyzer block screenshot",
+    "sha256": "7865ec4e9055ec674336625b8267af0001f4c868b30fe7e9849eabed802cbf1f"
+  },
+  {
+    "file": "HinhAnhBaoCao/Bai2/Screenshot 2026-10-07 165419.png",
+    "kind": "supplied Simulink configuration screenshot",
+    "sha256": "8165864a5eb7c66e3770af4e4fb17e8037841433acbe844d6e82bdc293167a2b"
+  },
+  {
+    "file": "HinhAnhBaoCao/Bai2/Screenshot 2026-10-07 165427.png",
+    "kind": "supplied Simulink configuration screenshot",
+    "sha256": "9c9c83fddfd01782df92c666ac277a8c1099da5891302bfe24e7c6e61e2aced1"
+  },
+  {
+    "file": "HinhAnhBaoCao/Bai2/Screenshot 2026-10-07 092441.png",
+    "kind": "supplied Simulink configuration screenshot",
+    "sha256": "67de6f96cf362d20a7808cf04572cc02ff894bf8c8a8ae0ace9b1859c68b8e76"
+  },
+  {
+    "file": "HinhAnhBaoCao/Bai2/Screenshot 2026-10-07 170220.png",
+    "kind": "supplied Simulink configuration screenshot",
+    "sha256": "65277c45462cce90e96a64cf685107655fa5b6a6fb9475c768dbd89a96e5587c"
+  },
+  {
+    "file": "HinhAnhBaoCao/Bai2/Screenshot 2026-10-07 170224.png",
+    "kind": "supplied Simulink configuration screenshot",
+    "sha256": "a07ad1a5ceb03668590c6a34f43c08295f7abcaccae260bbc2ddaafa6d2d672c"
+  },
+  {
+    "file": "HinhAnhBaoCao/Bai2/Screenshot 2026-10-07 170423.png",
+    "kind": "supplied Simulink configuration screenshot",
+    "sha256": "34ef3bf2e2c063b90c205b9580c2c8c55c47e98750708adb0c0ca471d90604da"
+  },
+  {
+    "file": "HinhAnhBaoCao/Bai2/Screenshot 2026-10-07 092604.png",
+    "kind": "supplied Simulink configuration screenshot",
+    "sha256": "802e0b36492c7157c58937caa81ca49ac1e2e9c9d1126188dc31ff02e21793a9"
+  }
+]

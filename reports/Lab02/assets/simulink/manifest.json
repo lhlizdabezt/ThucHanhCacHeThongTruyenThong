@@ -1,0 +1,107 @@
+[
+  {
+    "id": "fc",
+    "block": "Bai2/Spectrum\nAnalyzer1",
+    "file": "fc_spectrum1.jpg"
+  },
+  {
+    "id": "fc",
+    "block": "Bai2/Spectrum\nAnalyzer2",
+    "file": "fc_spectrum2.jpg"
+  },
+  {
+    "id": "fc",
+    "block": "Bai2/Spectrum\nAnalyzer3",
+    "file": "fc_spectrum3.jpg"
+  },
+  {
+    "id": "sc",
+    "block": "Bai2_Suppressed_Carrier/Spectrum\nAnalyzer1",
+    "file": "sc_spectrum1.jpg"
+  },
+  {
+    "id": "sc",
+    "block": "Bai2_Suppressed_Carrier/Spectrum\nAnalyzer2",
+    "file": "sc_spectrum2.jpg"
+  },
+  {
+    "id": "sc",
+    "block": "Bai2_Suppressed_Carrier/Spectrum\nAnalyzer3",
+    "file": "sc_spectrum3.jpg"
+  },
+  {
+    "id": "ssb_original",
+    "block": "Bai2_SSB/Spectrum\nAnalyzer1",
+    "file": "ssb_original_spectrum1.jpg"
+  },
+  {
+    "id": "ssb_original",
+    "block": "Bai2_SSB/Spectrum\nAnalyzer2",
+    "file": "ssb_original_spectrum2.jpg"
+  },
+  {
+    "id": "ssb_original",
+    "block": "Bai2_SSB/Spectrum\nAnalyzer3",
+    "file": "ssb_original_spectrum3.jpg"
+  },
+  {
+    "id": "ssb_original",
+    "block": "Bai2_SSB/Spectrum\nAnalyzer4",
+    "file": "ssb_original_spectrum4.jpg"
+  },
+  {
+    "id": "ssb_lsb",
+    "block": "Bai2_SSB/Spectrum\nAnalyzer1",
+    "file": "ssb_lsb_spectrum1.jpg"
+  },
+  {
+    "id": "ssb_lsb",
+    "block": "Bai2_SSB/Spectrum\nAnalyzer2",
+    "file": "ssb_lsb_spectrum2.jpg"
+  },
+  {
+    "id": "ssb_lsb",
+    "block": "Bai2_SSB/Spectrum\nAnalyzer3",
+    "file": "ssb_lsb_spectrum3.jpg"
+  },
+  {
+    "id": "ssb_lsb",
+    "block": "Bai2_SSB/Spectrum\nAnalyzer4",
+    "file": "ssb_lsb_spectrum4.jpg"
+  },
+  {
+    "id": "noise",
+    "block": "Bai2_AM_Co_Nhieu/Spectrum\nAnalyzer1",
+    "file": "noise_spectrum1.jpg"
+  },
+  {
+    "id": "noise",
+    "block": "Bai2_AM_Co_Nhieu/Spectrum\nAnalyzer2",
+    "file": "noise_spectrum2.jpg"
+  },
+  {
+    "id": "noise",
+    "block": "Bai2_AM_Co_Nhieu/Spectrum\nAnalyzer3",
+    "file": "noise_spectrum3.jpg"
+  },
+  {
+    "id": "noise",
+    "block": "Bai2_AM_Co_Nhieu/Spectrum\nAnalyzer4",
+    "file": "noise_spectrum4.jpg"
+  },
+  {
+    "id": "fc_mu05",
+    "block": "Bai2/Spectrum\nAnalyzer1",
+    "file": "fc_mu05_spectrum1.jpg"
+  },
+  {
+    "id": "fc_mu05",
+    "block": "Bai2/Spectrum\nAnalyzer2",
+    "file": "fc_mu05_spectrum2.jpg"
+  },
+  {
+    "id": "fc_mu05",
+    "block": "Bai2/Spectrum\nAnalyzer3",
+    "file": "fc_mu05_spectrum3.jpg"
+  }
+]

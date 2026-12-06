@@ -1,0 +1,6 @@
+#let dc1 = [$4,8543 dot 10^8$]
+#let gain1 = [$1,8327 dot 10^8$]
+#let harm1 = [0,0101%]
+#let dc2 = [$5,0927 dot 10^8$]
+#let gain2 = [$3,6438 dot 10^8$]
+#let harm2 = [0,0202%]

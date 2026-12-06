@@ -1,0 +1,236 @@
+[
+  {
+    "id": "fc",
+    "kind": "Simulink diagram",
+    "model": "Bai2",
+    "file": "fc_model.png"
+  },
+  {
+    "id": "fc",
+    "kind": "Simulink Scope",
+    "model": "Bai2",
+    "file": "fc_scope1.png"
+  },
+  {
+    "id": "fc",
+    "kind": "Simulink Scope",
+    "model": "Bai2",
+    "file": "fc_scope2.png"
+  },
+  {
+    "id": "sc",
+    "kind": "Simulink diagram",
+    "model": "Bai2_Suppressed_Carrier",
+    "file": "sc_model.png"
+  },
+  {
+    "id": "sc",
+    "kind": "Simulink Scope",
+    "model": "Bai2_Suppressed_Carrier",
+    "file": "sc_scope1.png"
+  },
+  {
+    "id": "sc",
+    "kind": "Simulink Scope",
+    "model": "Bai2_Suppressed_Carrier",
+    "file": "sc_scope2.png"
+  },
+  {
+    "id": "ssb_original",
+    "kind": "Simulink diagram",
+    "model": "Bai2_SSB",
+    "file": "ssb_original_model.png"
+  },
+  {
+    "id": "ssb_original",
+    "kind": "Simulink Scope",
+    "model": "Bai2_SSB",
+    "file": "ssb_original_scope1.png"
+  },
+  {
+    "id": "ssb_original",
+    "kind": "Simulink Scope",
+    "model": "Bai2_SSB",
+    "file": "ssb_original_scope2.png"
+  },
+  {
+    "id": "ssb_lsb",
+    "kind": "Simulink diagram",
+    "model": "Bai2_SSB",
+    "file": "ssb_lsb_model.png"
+  },
+  {
+    "id": "ssb_lsb",
+    "kind": "Simulink Scope",
+    "model": "Bai2_SSB",
+    "file": "ssb_lsb_scope1.png"
+  },
+  {
+    "id": "ssb_lsb",
+    "kind": "Simulink Scope",
+    "model": "Bai2_SSB",
+    "file": "ssb_lsb_scope2.png"
+  },
+  {
+    "id": "noise",
+    "kind": "Simulink diagram",
+    "model": "Bai2_AM_Co_Nhieu",
+    "file": "noise_model.png"
+  },
+  {
+    "id": "noise",
+    "kind": "Simulink Scope",
+    "model": "Bai2_AM_Co_Nhieu",
+    "file": "noise_scope1.png"
+  },
+  {
+    "id": "noise",
+    "kind": "Simulink Scope",
+    "model": "Bai2_AM_Co_Nhieu",
+    "file": "noise_scope2.png"
+  },
+  {
+    "id": "fc_mu05",
+    "kind": "Simulink diagram",
+    "model": "Bai2",
+    "file": "fc_mu05_model.png"
+  },
+  {
+    "id": "fc_mu05",
+    "kind": "Simulink Scope",
+    "model": "Bai2",
+    "file": "fc_mu05_scope1.png"
+  },
+  {
+    "id": "fc_mu05",
+    "kind": "Simulink Scope",
+    "model": "Bai2",
+    "file": "fc_mu05_scope2.png"
+  },
+  {
+    "id": "fc",
+    "kind": "MATLAB Spectrum Analyzer from Simulink samples",
+    "model": "Bai2",
+    "file": "fc_spectrum1.png"
+  },
+  {
+    "id": "fc",
+    "kind": "MATLAB Spectrum Analyzer from Simulink samples",
+    "model": "Bai2",
+    "file": "fc_spectrum2.png"
+  },
+  {
+    "id": "fc",
+    "kind": "MATLAB Spectrum Analyzer from Simulink samples",
+    "model": "Bai2",
+    "file": "fc_spectrum3.png"
+  },
+  {
+    "id": "sc",
+    "kind": "MATLAB Spectrum Analyzer from Simulink samples",
+    "model": "Bai2_Suppressed_Carrier",
+    "file": "sc_spectrum1.png"
+  },
+  {
+    "id": "sc",
+    "kind": "MATLAB Spectrum Analyzer from Simulink samples",
+    "model": "Bai2_Suppressed_Carrier",
+    "file": "sc_spectrum2.png"
+  },
+  {
+    "id": "sc",
+    "kind": "MATLAB Spectrum Analyzer from Simulink samples",
+    "model": "Bai2_Suppressed_Carrier",
+    "file": "sc_spectrum3.png"
+  },
+  {
+    "id": "ssb_original",
+    "kind": "MATLAB Spectrum Analyzer from Simulink samples",
+    "model": "Bai2_SSB",
+    "file": "ssb_original_spectrum1.png"
+  },
+  {
+    "id": "ssb_original",
+    "kind": "MATLAB Spectrum Analyzer from Simulink samples",
+    "model": "Bai2_SSB",
+    "file": "ssb_original_spectrum2.png"
+  },
+  {
+    "id": "ssb_original",
+    "kind": "MATLAB Spectrum Analyzer from Simulink samples",
+    "model": "Bai2_SSB",
+    "file": "ssb_original_spectrum3.png"
+  },
+  {
+    "id": "ssb_original",
+    "kind": "MATLAB Spectrum Analyzer from Simulink samples",
+    "model": "Bai2_SSB",
+    "file": "ssb_original_spectrum4.png"
+  },
+  {
+    "id": "ssb_lsb",
+    "kind": "MATLAB Spectrum Analyzer from Simulink samples",
+    "model": "SSB_LSB",
+    "file": "ssb_lsb_spectrum1.png"
+  },
+  {
+    "id": "ssb_lsb",
+    "kind": "MATLAB Spectrum Analyzer from Simulink samples",
+    "model": "SSB_LSB",
+    "file": "ssb_lsb_spectrum2.png"
+  },
+  {
+    "id": "ssb_lsb",
+    "kind": "MATLAB Spectrum Analyzer from Simulink samples",
+    "model": "SSB_LSB",
+    "file": "ssb_lsb_spectrum3.png"
+  },
+  {
+    "id": "ssb_lsb",
+    "kind": "MATLAB Spectrum Analyzer from Simulink samples",
+    "model": "SSB_LSB",
+    "file": "ssb_lsb_spectrum4.png"
+  },
+  {
+    "id": "noise",
+    "kind": "MATLAB Spectrum Analyzer from Simulink samples",
+    "model": "Bai2_AM_Co_Nhieu",
+    "file": "noise_spectrum1.png"
+  },
+  {
+    "id": "noise",
+    "kind": "MATLAB Spectrum Analyzer from Simulink samples",
+    "model": "Bai2_AM_Co_Nhieu",
+    "file": "noise_spectrum2.png"
+  },
+  {
+    "id": "noise",
+    "kind": "MATLAB Spectrum Analyzer from Simulink samples",
+    "model": "Bai2_AM_Co_Nhieu",
+    "file": "noise_spectrum3.png"
+  },
+  {
+    "id": "fc_mu05",
+    "kind": "MATLAB Spectrum Analyzer from Simulink samples",
+    "model": "FC_mu05",
+    "file": "fc_mu05_spectrum1.png"
+  },
+  {
+    "id": "fc_mu05",
+    "kind": "MATLAB Spectrum Analyzer from Simulink samples",
+    "model": "FC_mu05",
+    "file": "fc_mu05_spectrum2.png"
+  },
+  {
+    "id": "fc_mu05",
+    "kind": "MATLAB Spectrum Analyzer from Simulink samples",
+    "model": "FC_mu05",
+    "file": "fc_mu05_spectrum3.png"
+  },
+  {
+    "id": "noise",
+    "kind": "MATLAB Spectrum Analyzer from Simulink samples",
+    "model": "Bai2_AM_Co_Nhieu",
+    "file": "noise_spectrum4.png"
+  }
+]

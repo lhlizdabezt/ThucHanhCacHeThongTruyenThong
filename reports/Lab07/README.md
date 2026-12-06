@@ -1,0 +1,13 @@
+# Lab07: Error-control coding
+
+Compare linear block coding and convolutional coding with Viterbi decoding.
+
+[Read the submitted report](../../pdf/Lab07.pdf).
+
+Use the submitted report to match source files and screenshots to the laboratory sequence.
+
+Build the editable source with Typst and the fonts named in the report. Run the following command from the repository root.
+
+```powershell
+typst compile --root . reports/Lab07/main.typ Lab07.pdf
+```

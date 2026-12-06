@@ -1,0 +1,45 @@
+# Communication Systems Laboratory
+
+Eight reports and their MATLAB, Simulink, and Typst source from the October-November 2026 Communication Systems Laboratory at the University of Science, Vietnam National University Ho Chi Minh City. The exercises follow one signal chain from waveform generation and modulation through multiplexing, detection, and error-control coding.
+
+## Labs
+
+| Report | Topic | Work |
+| --- | --- | --- |
+| [Lab01](pdf/Lab01.pdf) | Signal sources and FIR filtering | Create sampled signals, inspect time and frequency behavior, and design an FIR filter. |
+| [Lab02](pdf/Lab02.pdf) | Amplitude modulation | Implement DSB-FC, DSB-SC, and SSB. Inspect coherent detection and additive white Gaussian noise. |
+| [Lab03](pdf/Lab03.pdf) | Frequency modulation | Generate FM, compare demodulator paths, and inspect the receive filter and output signal. |
+| [Lab04](pdf/Lab04.pdf) | PCM and time division multiplexing | Model sampling, quantization, encoding, and two- and three-channel PCM-TDM. |
+| [Lab05a](pdf/Lab05a.pdf) | OOK and BFSK | Compare symbol waveforms and the bandwidth before and after pulse shaping. |
+| [Lab05b](pdf/Lab05b.pdf) | BPSK and QPSK | Inspect coherent receivers, bandwidth, and bit error rate (BER) under additive white Gaussian noise. |
+| [Lab06](pdf/Lab06.pdf) | Huffman source coding | Build prefix codes, check decoding, and compare first-, second-, and third-order sources. |
+| [Lab07](pdf/Lab07.pdf) | Error-control coding | Compare linear block coding and convolutional coding with Viterbi decoding. |
+
+## Run a lab
+
+1. Open the relevant report and identify its model or script. The original executable lab folders are under [MATLAB_SImulink_Files](MATLAB_SImulink_Files/). The report sources and their figures are under [reports](reports/).
+2. Open MATLAB R2025b with Simulink. Install Communications Toolbox, DSP System Toolbox, and Signal Processing Toolbox for models that use those blocks.
+3. Open an SLX file in Simulink and run it. Review the model block settings, Scope traces, and the expected output in the corresponding report. Run the standalone M-files from their lab directory.
+4. To rebuild a report, install Typst and the original Times New Roman and Cambria Math fonts. Run `typst compile --root . reports/LabNN/main.typ LabNN.pdf` from the repository root. Typst resolves the pinned Codly packages used in the report source.
+
+## Simulation previews
+
+![Two-channel, 5-bit PCM-TDM signal path](reports/Lab04/assets/TDM_2CH5_model.png)
+
+Two-channel, 5-bit PCM-TDM signal path.
+
+![Simulated BPSK and QPSK bit error rates](reports/Lab05b/assets/ber-compare.png)
+
+Simulated BPSK and QPSK bit error rates.
+
+![Convolutional encoder and Viterbi decoder in Simulink](reports/Lab07/assets/chap-model.png)
+
+Convolutional encoder and Viterbi decoder in Simulink.
+
+## FAQ
+
+**Why can BER results vary between runs?** The simulations use finite random bit streams. Compare the modulation, signal-to-noise ratio, stopping conditions, and number of simulated bits before comparing runs.
+
+**Why are the submitted reports in Vietnamese?** They preserve the course submission language and technical notation. The project index and operating instructions are in American English.
+
+Cataloged by Luong Hai Long. Published copies omit student-number fields from the submitted PDFs.
