@@ -77,4 +77,4 @@ $ <eq-block>
 
 Hệ thống trong đề chỉ gồm mã hóa và giải mã nguồn; không có khối gây lỗi kênh. Phía phát và phía thu dùng cùng bảng mã, cùng thứ tự bit `left-msb` và cùng quy ước ghép khối. Với bậc 3, phía thu biết chiều dài gốc $n$ để bỏ đúng số bit đệm sau giải mã.
 
-Nguồn ngẫu nhiên được giữ nguyên $n=10$ và $p=0.2$ như đề bài. Lệnh bổ sung `rng(, 'twister')` cố định trạng thái bộ sinh để có thể lặp lại kết quả và so sánh hai bậc trên cùng một chuỗi. Chuỗi thu được trong lần chạy kiểm chứng là `0100010000`; việc cố định bộ sinh không thay đổi xác suất thiết kế của nguồn.
+Nguồn Bernoulli có xác suất bit 1 bằng $p=0.2$. Phép đối chiếu hai bậc trong báo cáo dùng cùng bản tin mười bit đã ghi lại, `0100010000`. Tệp `replay_huffman_example.m` dùng trực tiếp bản tin này để tái lập kết quả. Các chương trình thực hành vẫn sinh ngẫu nhiên với $n=10$ ở bậc 2 và $n=15$ ở bậc 3.

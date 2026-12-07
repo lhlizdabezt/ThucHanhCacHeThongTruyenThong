@@ -4,7 +4,7 @@
 
 == Phần 2 – Câu 1: Giải thích từng dòng chương trình
 
-Chương trình tạo 10 bit nhị phân độc lập với xác suất bit 1 bằng 0.2, ghép hai bit liên tiếp thành một ký hiệu, mã hóa Huffman rồi thực hiện các phép biến đổi ngược để khôi phục 10 bit. Dưới đây là chương trình của đề, bổ sung bộ sinh có trạng thái cố định và các lệnh tính chỉ tiêu để trả lời Câu 2.
+Chương trình tạo 10 bit nhị phân độc lập với xác suất bit 1 bằng 0.2, ghép hai bit liên tiếp thành một ký hiệu, mã hóa Huffman rồi thực hiện các phép biến đổi ngược để khôi phục 10 bit. Chương trình thực hành dưới đây tính các chỉ tiêu của Câu 2 trên một mẫu ngẫu nhiên.
 
 #codefile("mo_rong_bac2")
 
@@ -18,8 +18,6 @@ Giải thích các lệnh theo thứ tự thực hiện:
     [*Tác dụng và kích thước dữ liệu*],
     [`clear all`],
     [Xóa các biến cũ trong vùng làm việc trước khi chạy chương trình.],
-    [`rng(...)`],
-    [Cố định bộ sinh ngẫu nhiên để tái lập kết quả; đây là lệnh bổ sung cho mục đích kiểm chứng.],
     [`n = 10`],
     [Đặt chiều dài chuỗi nguồn bằng 10 bit; số này chia hết cho 2.],
     [`p = 0.2`],
@@ -79,7 +77,7 @@ Phép `reshape` trong đề dựa trên cách MATLAB điền phần tử theo c�
 
 #step(1)[Ghi nhận chuỗi bit nguồn thực tế.]
 
-Với trạng thái bộ sinh đã nêu, MATLAB tạo chuỗi:
+Bản tin của lần chạy đã ghi lại trong báo cáo là:
 
 #output("x = [0 1 0 0 0 1 0 0 0 0]")
 

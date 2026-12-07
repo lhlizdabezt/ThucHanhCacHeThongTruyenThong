@@ -36,6 +36,8 @@ Simulated BPSK and QPSK bit error rates.
 
 Convolutional encoder and Viterbi decoder in Simulink.
 
+[Simulink lab captures](HinhAnhBaoCao/README.md) show the spectrum, receive filter startup, decoder settings, and other outputs from the original lab runs.
+
 ## FAQ
 
 **Why can BER results vary between runs?** The simulations use finite random bit streams. Compare the modulation, signal-to-noise ratio, stopping conditions, and number of simulated bits before comparing runs.

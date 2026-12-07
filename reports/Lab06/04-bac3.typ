@@ -4,7 +4,7 @@
 
 == Phần 2 – Câu 3: Chương trình mở rộng bậc 3
 
-Mở rộng bậc 3 ghép ba bit nguồn liên tiếp thành một ký hiệu, nên bảng chữ cái có tám phần tử từ `000` đến `111`. Vẫn giữ $n=10$ để so sánh trên cùng chuỗi nguồn của đề. Vì 10 không chia hết cho 3, chương trình thêm hai bit 0 ở cuối, mã hóa bốn khối rồi loại đúng hai bit đệm sau khi giải mã.
+Mở rộng bậc 3 ghép ba bit nguồn liên tiếp thành một ký hiệu, nên bảng chữ cái có tám phần tử từ `000` đến `111`. Ví dụ đối chiếu trong báo cáo giữ $n=10$ để dùng cùng bản tin với bậc 2. Vì 10 không chia hết cho 3, lần tái lập thêm hai bit 0 ở cuối, mã hóa bốn khối rồi loại đúng hai bit đệm sau khi giải mã.
 
 #step(1)[Xử lý chiều dài trước khi định dạng.]
 
@@ -23,7 +23,7 @@ Chọn số bit đệm $r$ sao cho $0 <= r < 3$ và $N=n+r$ chia hết cho 3. L�
 
 #codefile("mo_rong_bac3")
 
-Các lệnh tạo nguồn, tạo bảng mã và mã hóa–giải mã giữ nguyên ý nghĩa của bậc 2. Những thay đổi cần thiết được giải thích theo từng nhóm lệnh dưới đây.
+Chương trình thực hành ở trên sinh 15 bit và dùng thứ tự ký hiệu của bài giảng. Để tái lập bảng mã và chuỗi bit minh họa trong báo cáo, dùng bản tin mười bit và thứ tự nhãn tăng dần trong `replay_huffman_example.m`. Bảng sau trình bày kích thước dữ liệu của ví dụ mười bit.
 
 #tbl(
   tab(
@@ -45,9 +45,9 @@ Các lệnh tạo nguồn, tạo bảng mã và mã hóa–giải mã giữ nguy
     [`sig = t + 1`],
     [Đổi giá trị 0–7 thành nhãn ký hiệu 1–8.],
     [`symbols = 1:8`],
-    [Khai báo tám ký hiệu tương ứng tám bộ ba.],
+    [Trong ví dụ, duyệt tám nhãn theo thứ tự tăng dần. Chương trình thực hành đặt nhãn 5 trước nhãn 4 và đổi vị trí xác suất tương ứng.],
     [`prob = [...]`],
-    [Liệt kê tích xác suất của từng bộ ba theo đúng thứ tự từ `000` đến `111`.],
+    [Tính tích xác suất của từng bộ ba; mỗi xác suất theo đúng vị trí của nhãn tương ứng.],
     [`huffmandict`, `huffmanenco`, `huffmandeco`],
     [Giữ nguyên ba hàm của đề; đầu vào lúc này là nguồn mở rộng bậc 3.],
     [`de2bi(th,3,'left-msb')`],

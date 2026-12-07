@@ -11,3 +11,5 @@ Build the editable source with Typst and the fonts named in the report. Run the 
 ```powershell
 typst compile --root . reports/Lab04/main.typ Lab04.pdf
 ```
+
+See the [Simulink capture index](../../HinhAnhBaoCao/README.md#capture-index) for additional model settings and results.
