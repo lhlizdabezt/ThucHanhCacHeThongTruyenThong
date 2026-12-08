@@ -15,6 +15,14 @@ Eight reports and their MATLAB, Simulink, and Typst source from the October-Nove
 | [Lab06](pdf/Lab06.pdf) | Huffman source coding | Build prefix codes, check decoding, and compare first-, second-, and third-order sources. |
 | [Lab07](pdf/Lab07.pdf) | Error-control coding | Compare linear block coding and convolutional coding with Viterbi decoding. |
 
+## Worked examples
+
+[Worked Examples](practice/Communication-Systems-Worked-Examples.pdf) covers coherent AM detection, three-channel PCM-TDM framing, BFSK correlation, and block Huffman coding. Each example gives the input parameters, expected results, and the signals to inspect in Simulink. The [editable Typst source](practice/communication-systems-worked-examples.typ) is included.
+
+Run `run('practice/check_worked_examples.m')` from the repository root in MATLAB to reproduce the four numerical checks. The script uses base MATLAB. It verifies the ideal coherent-mixer recovery, PCM frame ordering, BFSK branch sums, and Huffman round trips. Consult the reports above for the full Simulink models.
+
+Rebuild the PDF with `typst compile --root . --pdf-standard a-2u practice/communication-systems-worked-examples.typ practice/Communication-Systems-Worked-Examples.pdf`.
+
 ## Run a lab
 
 1. Open the relevant report and identify its model or script. The original executable lab folders are under [MATLAB_SImulink_Files](MATLAB_SImulink_Files/). The report sources and their figures are under [reports](reports/).
