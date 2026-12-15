@@ -15,6 +15,16 @@ Eight reports and their MATLAB, Simulink, and Typst source from the October-Nove
 | [Lab06](pdf/Lab06.pdf) | Huffman source coding | Build prefix codes, check decoding, and compare first-, second-, and third-order sources. |
 | [Lab07](pdf/Lab07.pdf) | Error-control coding | Compare linear block coding and convolutional coding with Viterbi decoding. |
 
+## Laboratory handbook
+
+[Handbook, 233 pages](practice/handbook/Communication-Lab-Handbook.pdf) · [English topic index](practice/handbook/README.md) · [Three Simulink models](practice/handbook/models/)
+
+The student handbook contains 30 practice sets and worked solutions, a Simulink block index, and step-by-step model setup. It preserves the original coursework language. The public edition omits the two instructor-provided exam forms.
+
+![Full-carrier AM transmitter and synchronous receiver with six signals routed to a scope](practice/handbook/figures/am-l01-simulink-model.png)
+
+Practice set L01 uses a 300 Hz message and a 6 kHz carrier. The transmitted signal has sidebands at 5.7 and 6.3 kHz. The receiver multiplies by a synchronized carrier, filters the result, and removes the DC term before restoring the message amplitude.
+
 ## Worked examples
 
 [Worked Examples](practice/Communication-Systems-Worked-Examples.pdf) covers coherent AM detection, three-channel PCM-TDM framing, BFSK correlation, and block Huffman coding. Each example gives the input parameters, expected results, and the signals to inspect in Simulink. The [editable Typst source](practice/communication-systems-worked-examples.typ) is included.
