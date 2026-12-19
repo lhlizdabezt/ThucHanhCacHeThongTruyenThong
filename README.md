@@ -1,15 +1,27 @@
 # Communication Systems Laboratory
 
-Eight reports and their MATLAB, Simulink, and Typst source from the October-November 2026 Communication Systems Laboratory at the University of Science, Vietnam National University Ho Chi Minh City. The exercises follow one signal chain from waveform generation and modulation through multiplexing, detection, and error-control coding.
+These eight MATLAB and Simulink labs follow a signal from generation and modulation through multiplexing, detection, and error correction. The work comes from the October and November 2026 laboratory course at the University of Science, Vietnam National University Ho Chi Minh City.
+
+[English results guide](guide/Communication-Lab-Results.pdf) · [Reproduce the calculations](guide/) · [Download the guide source and figures](https://github.com/lhlizdabezt/ThucHanhCacHeThongTruyenThong/releases/download/v1.3.0/Communication-Lab-Guide-Source.zip)
+
+## Why the energy setting matters
+
+A QPSK symbol carries two bits. In Lab 05b, the receiver recorded 100 errors in 17,991 bits with an energy-per-bit setting of 5 dB. Changing to 5 dB per symbol gave an equivalent bit setting of 1.99 dB. The receiver then recorded 100 errors in 2,732 bits. Both counts come from the [saved simulation results](reports/Lab05b/ber.csv).
+
+| 5 dB per bit | 10 dB per bit |
+| --- | --- |
+| ![QPSK points spread toward the decision axes at 5 dB](reports/Lab05b/assets/qpsk-const5.png) | ![QPSK points cluster near the four reference positions at 10 dB](reports/Lab05b/assets/qpsk-const10.png) |
+
+Both plots use energy per bit. The higher setting produces tighter clusters.
 
 ## Labs
 
 | Report | Topic | Work |
 | --- | --- | --- |
 | [Lab01](pdf/Lab01.pdf) | Signal sources and FIR filtering | Create sampled signals, inspect time and frequency behavior, and design an FIR filter. |
-| [Lab02](pdf/Lab02.pdf) | Amplitude modulation | Implement DSB-FC, DSB-SC, and SSB. Inspect coherent detection and additive white Gaussian noise. |
+| [Lab02](pdf/Lab02.pdf) | Amplitude modulation | Implement full-carrier, suppressed-carrier, and single-sideband AM. Inspect the receive spectrum before and after filtering. |
 | [Lab03](pdf/Lab03.pdf) | Frequency modulation | Generate FM, compare demodulator paths, and inspect the receive filter and output signal. |
-| [Lab04](pdf/Lab04.pdf) | PCM and time division multiplexing | Model sampling, quantization, encoding, and two- and three-channel PCM-TDM. |
+| [Lab04](pdf/Lab04.pdf) | PCM and time-division multiplexing | Model sampling, quantization, encoding, and two- and three-channel PCM-TDM. |
 | [Lab05a](pdf/Lab05a.pdf) | OOK and BFSK | Compare symbol waveforms and the bandwidth before and after pulse shaping. |
 | [Lab05b](pdf/Lab05b.pdf) | BPSK and QPSK | Inspect coherent receivers, bandwidth, and bit error rate (BER) under additive white Gaussian noise. |
 | [Lab06](pdf/Lab06.pdf) | Huffman source coding | Build prefix codes, check decoding, and compare first-, second-, and third-order sources. |
@@ -44,15 +56,15 @@ Rebuild the PDF with `typst compile --root . --pdf-standard a-2u practice/commun
 
 ![Two-channel, 5-bit PCM-TDM signal path](reports/Lab04/assets/TDM_2CH5_model.png)
 
-Two-channel, 5-bit PCM-TDM signal path.
+The two-channel model serializes ten bits per 125 µs frame, for a payload rate of 80 kbit/s.
 
 ![Simulated BPSK and QPSK bit error rates](reports/Lab05b/assets/ber-compare.png)
 
-Simulated BPSK and QPSK bit error rates.
+The two curves use the same energy-per-bit convention. Each point represents a finite run with its own error count and denominator.
 
 ![Convolutional encoder and Viterbi decoder in Simulink](reports/Lab07/assets/chap-model.png)
 
-Convolutional encoder and Viterbi decoder in Simulink.
+For the input 11001, the convolutional encoder produces the pairs 11, 01, 01, 11, and 11 before termination. Align the decoded bits with the source before counting errors.
 
 [Simulink lab captures](HinhAnhBaoCao/README.md) show the spectrum, receive filter startup, decoder settings, and other outputs from the original lab runs.
 
@@ -60,6 +72,6 @@ Convolutional encoder and Viterbi decoder in Simulink.
 
 **Why can BER results vary between runs?** The simulations use finite random bit streams. Compare the modulation, signal-to-noise ratio, stopping conditions, and number of simulated bits before comparing runs.
 
-**Why are the submitted reports in Vietnamese?** They preserve the course submission language and technical notation. The project index and operating instructions are in American English.
+**Where can I find the English results?** The [eight-page guide](guide/Communication-Lab-Results.pdf) gives one worked example per report, with links to the original Vietnamese course material.
 
 Cataloged by Luong Hai Long. Published copies omit student-number fields from the submitted PDFs.

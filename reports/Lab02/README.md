@@ -4,7 +4,9 @@ Implement DSB-FC, DSB-SC, and SSB. Inspect coherent detection and additive white
 
 [Read the submitted report](../../pdf/Lab02.pdf).
 
-Use the submitted report to match source files and screenshots to the laboratory sequence.
+[English results, page 2](../../guide/Communication-Lab-Results.pdf#page=2) · [Check the calculations](../../guide/)
+
+In the full-carrier example, locate the 5 kHz carrier and the sidebands 200 Hz away. Move the probe to the receiver mixer output. The new groups near DC and 10 kHz appear before low-pass filtering.
 
 Build the editable source with Typst and the fonts named in the report. Run the following command from the repository root.
 
